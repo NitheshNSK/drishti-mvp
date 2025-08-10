@@ -1,0 +1,111 @@
+
+> drishti-games-mvp@1.0.0 start
+> node dist/server.js
+
+MongoDB Connected: ac-fek2dnh-shard-00-02.p2uzk8w.mongodb.net
+
+🚀 DRISHTI Games MVP Server is running!
+📡 Port: 3000
+🌍 Environment: development
+📊 MongoDB: Connected
+🔌 Socket.IO: Enabled
+🔒 Security: Enabled
+⚡ Real-time gaming: Ready
+
+API Endpoints:
+- Health: http://localhost:3000/health
+- Auth: http://localhost:3000/api/auth
+- Game: http://localhost:3000/api/game
+- Lucky Wheel: http://localhost:3000/api/game/wheel
+- Staking: http://localhost:3000/api/staking
+- Referral: http://localhost:3000/api/referral
+- Deposit: http://localhost:3000/api/deposit
+- Admin: http://localhost:3000/api/admin
+- Settings: http://localhost:3000/api/settings
+
+🎰 Lucky Wheel Routes:
+- GET /api/game/wheel/config - Wheel configuration
+- POST /api/game/wheel/spin - Spin the wheel
+- GET /api/game/wheel/history - User spin history
+- GET /api/game/wheel/stats - Wheel statistics
+
+🥇 Staking Routes:
+- GET /api/staking/pools - Available staking pools
+- POST /api/staking/join - Join a staking pool
+- POST /api/staking/withdraw - Withdraw from staking
+- GET /api/staking/positions - User staking positions
+- GET /api/staking/analytics - Staking analytics
+
+👥 Referral Routes:
+- POST /api/referral/bonus - Process referral bonus
+- POST /api/referral/signup-bonus - Process signup bonus
+
+👨‍💼 Admin Routes:
+- GET /api/admin/dashboard - Comprehensive dashboard
+- GET /api/admin/users/analytics - User analytics
+- PUT /api/admin/users/:id/ban - Ban/unban users
+- GET /api/admin/system/health - System health metrics
+- GET /api/admin/export/users - Export user data
+- GET /api/admin/transactions/analytics - Transaction analytics
+
+⚙️ Whitelabel Settings Routes:
+- GET /api/settings/config - Public configuration
+- GET /api/admin/settings - All settings (Admin)
+- PUT /api/admin/settings/bulk - Bulk update (Admin)
+- GET /api/admin/settings/export - Export settings (Admin)
+
+Socket.IO Events:
+- tap:perform - Handle tap actions
+- wheel:spin - Handle wheel spins (real-time)
+- staking:join - Join staking pools
+- user:status - Get user status
+
+Ready for Web3 gaming! 🎮
+      
+Claim daily reward error: MongoServerError: E11000 duplicate key error collection: test.challenges index: challengeId_1_userId_1 dup key: { challengeId: "daily-claim-6890f500e4e35c897791bdbb-Mon Aug 04 2025", userId: "6890f500e4e35c897791bdbb" }
+    at C:\Users\user\drishti-games-mvp\node_modules\mongodb\lib\operations\insert.js:50:33
+    at C:\Users\user\drishti-games-mvp\node_modules\mongodb\lib\operations\command.js:84:64
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  index: 0,
+  code: 11000,
+  keyPattern: { challengeId: 1, userId: 1 },
+  keyValue: {
+    challengeId: 'daily-claim-6890f500e4e35c897791bdbb-Mon Aug 04 2025',
+    userId: '6890f500e4e35c897791bdbb'
+  },
+  [Symbol(errorLabels)]: Set(0) {}
+}
+::1 - - [04/Aug/2025:18:02:01 +0000] "POST /api/challenges/daily-claim HTTP/1.1" 500 64 "-" "curl/8.7.1"
+Get daily challenges error: MongoServerError: E11000 duplicate key error collection: test.challenges index: challengeId_1_userId_1 dup key: { challengeId: "tap-6890f500e4e35c897791bdbb-Mon Aug 04 2025", userId: "6890f500e4e35c897791bdbb" }
+    at C:\Users\user\drishti-games-mvp\node_modules\mongodb\lib\operations\insert.js:50:33
+    at C:\Users\user\drishti-games-mvp\node_modules\mongodb\lib\operations\command.js:84:64
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  index: 0,
+  code: 11000,
+  keyPattern: { challengeId: 1, userId: 1 },
+  keyValue: {
+    challengeId: 'tap-6890f500e4e35c897791bdbb-Mon Aug 04 2025',
+    userId: '6890f500e4e35c897791bdbb'
+  },
+  [Symbol(errorLabels)]: Set(0) {}
+}
+::1 - - [04/Aug/2025:18:02:20 +0000] "GET /api/challenges/daily HTTP/1.1" 500 68 "-" "curl/8.7.1"
+::1 - - [04/Aug/2025:18:03:04 +0000] "GET /api/challenges/daily HTTP/1.1" 200 1552 "-" "curl/8.7.1"
+::1 - - [04/Aug/2025:18:03:15 +0000] "POST /api/challenges/daily-claim HTTP/1.1" 200 253 "-" "curl/8.7.1"
+Get daily challenges error: MongoServerError: E11000 duplicate key error collection: test.challenges index: challengeId_1_userId_1 dup key: { challengeId: "tap-6890f500e4e35c897791bdbb-Mon Aug 04 2025", userId: "6890f500e4e35c897791bdbb" }
+    at C:\Users\user\drishti-games-mvp\node_modules\mongodb\lib\operations\insert.js:50:33
+    at C:\Users\user\drishti-games-mvp\node_modules\mongodb\lib\operations\command.js:84:64
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  index: 0,
+  code: 11000,
+  keyPattern: { challengeId: 1, userId: 1 },
+  keyValue: {
+    challengeId: 'tap-6890f500e4e35c897791bdbb-Mon Aug 04 2025',
+    userId: '6890f500e4e35c897791bdbb'
+  },
+  [Symbol(errorLabels)]: Set(0) {}
+}
+::1 - - [04/Aug/2025:18:03:26 +0000] "GET /api/challenges/daily HTTP/1.1" 500 68 "-" "curl/8.7.1"
+::1 - - [04/Aug/2025:18:03:51 +0000] "POST /api/admin/challenges HTTP/1.1" 403 49 "-" "curl/8.7.1"
+::1 - - [04/Aug/2025:18:04:19 +0000] "POST /api/admin/challenges HTTP/1.1" 403 49 "-" "curl/8.7.1"
+^C
